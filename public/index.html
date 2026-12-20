@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>RuStudio AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">R</span><div><b>RuStudio AI</b><small>Roblox coding assistant</small></div></div>
+      <button id="newChat" class="new-chat">＋ Chat baru</button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="side-link active">✦ AI Assistant</button>
+      <div class="side-note">Buat, pahami, dan perbaiki script Luau dengan bantuan AI.</div>
+      <div class="sidebar-bottom"><span class="status-dot"></span> AgentRouter gateway</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">R</span><b>RuStudio AI</b></div>
+        <div class="top-label">AI CHAT <span> / </span> ROBLOX LUAU</div>
+        <div class="top-actions"><span class="connection"><i></i> Online UI</span></div>
+      </header>
+
+      <section class="chat-wrap">
+        <div id="welcome" class="welcome">
+          <div class="hero-icon">✦</div>
+          <p class="eyebrow">YOUR ROBLOX DEVELOPMENT PARTNER</p>
+          <h1>Build something<br><span>awesome.</span></h1>
+          <p class="welcome-copy">Tanya apa saja tentang Roblox Studio, Luau, debugging, dan ide game.</p>
+          <div class="suggestions">
+            <button class="suggestion">Buat sistem sprint dengan tombol mobile</button>
+            <button class="suggestion">Jelaskan perbedaan Script dan LocalScript</button>
+            <button class="suggestion">Bantu debug script Luau saya</button>
+          </div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <form id="composer" class="composer">
+          <textarea id="prompt" rows="1" placeholder="Tulis pertanyaan atau ide script..." maxlength="4000"></textarea>
+          <div class="composer-footer">
+            <span>RuStudio AI dapat membuat kesalahan. Selalu uji script.</span>
+            <button id="send" type="submit" aria-label="Kirim">➤</button>
+          </div>
+        </form>
+        <p class="fineprint">Powered by AgentRouter · API key tetap di server</p>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
